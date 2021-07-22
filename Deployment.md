@@ -25,7 +25,7 @@
 5. Follow-up manual steps:
     - RDP into the Jump Server with the domain admin credentials (from Key Vault)
     - [Configure the Certification Authority](CA-Configuration)
-    - [Configure the ADFS](ADFS-Configuration)
+    - [Configure ADFS and WAP](ADFS-Configuration)
 
 The diagram below depicts how the PowerShell script and ARM template deploy the resources.
 
