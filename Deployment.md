@@ -25,4 +25,4 @@ Follow the instructions below to deploy.
 
 The diagram below depicts how the PowerShell script and ARM template deploy the resources.
 
-![DeploymentDiagram](/media/deploymentDiagram.PNG)
+![DeploymentDiagram](media/deploymentDiagram.PNG)
