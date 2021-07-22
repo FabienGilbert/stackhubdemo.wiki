@@ -9,4 +9,4 @@ This repo contains scripts and templates to build a highly available AD-backed A
 
 The diagram below depicts the architecture that gets deployed.
 
-![ArchitectureDiagram](/media/architectureDiagram.PNG)
+![ArchitectureDiagram](media/architectureDiagram.PNG)
