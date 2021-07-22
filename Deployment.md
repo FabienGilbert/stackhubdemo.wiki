@@ -22,6 +22,10 @@ Follow the instructions below to deploy.
 2. Run a local PowerShell session with the Az Stack modules installed. See [this](https://docs.microsoft.com/en-us/azure-stack/operator/powershell-install-az-module?view=azs-2008#4-connected-install-with-internet-connectivity) to find out how to install the modules for Stack.
 3. Connect to the desired tenant `Connect-AzAccount -Environment AzureStack`
 4. Run `deploy.ps1`
+5. Follow-up manual steps:
+    - RDP into the Jump Server with the domain admin credentials (from Key Vault)
+    - [Configure the Certification Authority]('CA Configuration.md')
+    - [Configure the ADFS]('ADFS Configuration.md')
 
 The diagram below depicts how the PowerShell script and ARM template deploy the resources.
 
