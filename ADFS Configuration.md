@@ -1,4 +1,4 @@
-This wiki contains instructions to perform the manual ADFS & Web Application Proxy configuration.
+# Manual ADFS and WAP configuration steps
 
 1. Copy the script below to PowerShell ISE on the Jump Server.
 2. Edit the parameter section with values from your environment.

@@ -1,4 +1,4 @@
-Follow the instructions below to deploy.
+# Deployment Instructions
 
 1. Edit ARM parameter file `azuredeploy.parameters.json`
     - Deployment prefix that precedes all resource names.
@@ -24,9 +24,11 @@ Follow the instructions below to deploy.
 4. Run `deploy.ps1`
 5. Follow-up manual steps:
     - RDP into the Jump Server with the domain admin credentials (from Key Vault)
-    - [Configure the Certification Authority]('CA Configuration.md')
-    - [Configure the ADFS]('ADFS Configuration.md')
+    - [Configure the Certification Authority](CA-Configuration)
+    - [Configure the ADFS](ADFS-Configuration)
 
 The diagram below depicts how the PowerShell script and ARM template deploy the resources.
+
+# Deployment Diagram
 
 ![DeploymentDiagram](media/deploymentDiagram.PNG)

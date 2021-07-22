@@ -1,6 +1,6 @@
-This wiki contains instructions to perform the manual Certification Authority configuration.
+# Manual Certification Authority configuration steps
 
-# Configure CRL and OCSP
+## Configure CRL and OCSP
 
 Configuring CRL and OCSP is required so that SSL clients can check whether SSL certificates are revoked or still valid. It is important to do this before issuing any certificate, because certificates contain this information as part of their public key.
 
@@ -59,7 +59,7 @@ Configuring CRL and OCSP is required so that SSL clients can check whether SSL c
     - The output should show successful CRL and OCSP verification:
         ![successfulCertutil](media/certutilSuccessful.png)
 
-# Create ADFS Certificate Template
+## Create ADFS Certificate Template
 
 1. Create Custom Computer Certificate Template
 
